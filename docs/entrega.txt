@@ -1,0 +1,11 @@
+GLOBAL SOLUTION - 3SIR
+Microservice and Web Engineering & IT Services
+
+INTEGRANTES
+Nome: Gabriel de Lima | RM: 99659
+Nome: Felipe Gasparetto Ohara Sato | RM: 554315
+Nome: Arthur Queiroz Nascimento | RM: 555205
+
+GITHUB: https://github.com/SEU_USUARIO/sime-citizen-api
+API AZURE: https://sime-citizen-api-99659.azurewebsites.net
+DOCKER HUB: https://hub.docker.com/r/SEU_USUARIO/sime-citizen-api
